@@ -13,6 +13,7 @@ import { useFonts } from 'expo-font';
 import * as SplashScreen from 'expo-splash-screen';
 import { useSQLiteContext, SQLiteProvider } from 'expo-sqlite';
 import { StatusBar } from 'expo-status-bar';
+import * as Updates from 'expo-updates';
 import { useEffect, useRef, useState } from 'react';
 import { Alert, AppState, BackHandler, Keyboard, Linking, Modal, Platform, Pressable, ScrollView, StyleSheet, Switch, Text, TextInput, useWindowDimensions, View } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -751,6 +752,7 @@ function SettingsScreen({ currency, reminderDays, busy, onCurrency, onReminders,
         <View style={styles.rowGrow}>
           <Text accessibilityLabel="Again" style={styles.aboutName}>again.</Text>
           <Label size={12} tone="#E6D7ED">Version {Constants.expoConfig?.version ?? '1.0.0'}</Label>
+          {Updates.channel === 'preview' && !Updates.isEmbeddedLaunch && <Label size={12} tone="#F6E888">Preview update active</Label>}
         </View>
       </View>
       <View style={styles.aboutPrivacy}>
