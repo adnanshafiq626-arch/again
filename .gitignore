@@ -41,3 +41,12 @@ app-example
 # generated native folders
 /ios
 /android
+
+# Local credentials and build artifacts
+.env
+.env.*
+!.env.example
+credentials.json
+*.keystore
+*.apk
+*.aab

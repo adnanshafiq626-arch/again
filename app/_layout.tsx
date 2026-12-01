@@ -1,4 +1,4 @@
 import { Stack } from 'expo-router';
 export default function Layout() {
-  return <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: '#FCF8FD' } }} />;
+  return <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: '#F4A68E' } }} />;
 }

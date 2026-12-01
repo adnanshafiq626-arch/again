@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "Cadence",
+    "name": "Again",
     "slug": "cadence",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/again-icon.png",
     "scheme": "cadence",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
@@ -12,14 +12,17 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.adnan.again",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "backgroundColor": "#F6E888",
+        "foregroundImage": "./assets/images/again-adaptive-foreground.png",
+        "monochromeImage": "./assets/images/again-adaptive-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "runtimeVersion": {
+        "policy": "fingerprint"
+      }
     },
     "web": {
       "output": "static",
@@ -30,19 +33,46 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
+          "image": "./assets/images/again-adaptive-foreground.png",
+          "imageWidth": 112,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
-          "dark": {
-            "backgroundColor": "#000000"
-          }
+          "backgroundColor": "#F4A68E"
+        }
+      ],
+      "expo-sqlite",
+      "@react-native-community/datetimepicker",
+      "expo-font",
+      "expo-image",
+      "expo-status-bar",
+      "expo-web-browser",
+      "expo-sharing",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/again-notification-icon.png",
+          "largeIcon": "./assets/images/again-notification-large.png",
+          "color": "#544365",
+          "defaultChannel": "again-renewals"
         }
       ]
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "033fb140-3dbe-463b-b575-b34c56222a6c"
+      }
+    },
+    "owner": "phone-lab",
+    "updates": {
+      "url": "https://u.expo.dev/033fb140-3dbe-463b-b575-b34c56222a6c"
     }
   }
 }
